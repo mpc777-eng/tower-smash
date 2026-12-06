@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#ff7a1a" />
+  <title>Tower Smash</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <script type="module" crossorigin src="./assets/index-C2zLbItd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CELkYPF4.css">
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="ui">
+    <div id="lobby">
+      <div class="card">
+        <h1>Tower Smash</h1>
+        <p class="tag">Build it tall. Knock it down!</p>
+        <button id="btn-play" class="big go">Let's Build!</button>
+        <button id="btn-mybuilds" class="big blue">My Builds</button>
+        <div class="maprow" id="maprow"></div>
+      </div>
+    </div>
+    <div id="hud" class="hidden">
+      <div id="topbar">
+        <div id="heightbox"><b id="height">0 m</b><span id="tallest">Tallest 0</span></div>
+        <button id="btn-sky" class="chip">Auto</button>
+        <button id="btn-speed" class="chip">1×</button>
+        <button id="btn-mute" class="chip">Sound</button>
+        <button id="btn-saves" class="chip">Saves</button>
+      </div>
+      <div id="banner" class="hidden">REPLAY</div>
+      <div id="record" class="hidden">Tallest!</div>
+      <div id="side">
+        <button id="btn-undo">Undo</button>
+        <button id="btn-clear">Clear</button>
+        <button id="btn-turn">Turn</button>
+        <button id="btn-hammer">Hammer</button>
+        <button id="btn-cut">Inside</button>
+        <button id="btn-left">◀</button>
+        <button id="btn-right">▶</button>
+        <button id="btn-slow" class="smashonly hidden">Slow</button>
+        <button id="btn-replay" class="smashonly hidden">Replay</button>
+        <button id="btn-rebuild" class="smashonly hidden">Rebuild</button>
+      </div>
+      <button id="btn-mode">SMASH!</button>
+      <button id="btn-det" class="hidden">DETONATE</button>
+      <div id="joy" class="hidden"><div id="stick"></div></div>
+      <div id="tray">
+        <div id="cats"></div>
+        <div id="tools"></div>
+      </div>
+    </div>
+    <div id="panel" class="hidden"></div>
+    <div id="modal" class="hidden">
+      <div class="card">
+        <p id="modal-text">Are you sure?</p>
+        <div class="row">
+          <button id="modal-yes" class="big go">Yes</button>
+          <button id="modal-no" class="big blue">No</button>
+        </div>
+      </div>
+    </div>
+    <div id="toast"></div>
+    <div id="fail" class="hidden">Graphics could not start on this device.</div>
+  </div>
+</body>
+</html>
